@@ -4,97 +4,179 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>RideHaven - Your Trusted Ride-Hailing App</title>
+  <meta name="description" content="RideHaven is a safe, affordable and reliable ride-hailing app. Book a ride in minutes or drive with us and earn on your own schedule."/>
+  <meta name="theme-color" content="#2e7d32"/>
+  <link rel="icon" href="images/logo.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="styles.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"/>
   <script src="script.js" defer></script>
 </head>
 <body>
-  <!-- Navbar with Hamburger Menu -->
+
+  <!-- Navbar -->
   <nav class="navbar">
-  <div class="logo">
-    <img src="images/logo.png" alt="RideHaven" class="logo-img">
-    RideHaven
-  </div>
-  <div class="nav-links">
-    <a href="#home">Home</a>
-    <a href="#features">Features</a>
-    <a href="#incentives">Drive and Earn</a>
-    <a href="#contact">Contact</a>
-  </div>
-  <div class="hamburger">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-</nav>
-	
-  <!-- Sliding Banner / Hero Carousel -->
-  <section id="home" class="carousel">
-    <div class="carousel-container">
-      <!-- Slide 1 -->
-      <div class="slide active">
-        <img src="images/banner1.png" alt="Drive with RideHaven"/>
-        <div class="caption">
-          <h2>Drive and Earn with RideHaven</h2>
-          <p>Flexible hours, great incentives, and the freedom to be your own boss.</p>
-          <a href="#drivers" class="btn">Start Driving</a>
-        </div>
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="" class="logo-img">
+        <span>Ride<em>Haven</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#drivers">Drive &amp; Earn</a>
+        <a href="staff.html">Our Team</a>
+        <a href="#contact">Contact</a>
+        <a href="#download" class="nav-cta">Get the App</a>
       </div>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
 
-      <!-- Slide 2 -->
-      <div class="slide">
-        <img src="images/banner2.png" alt="Affordable Rides"/>
-        <div class="caption">
-          <h2>Affordable Rides, Every Day</h2>
-          <p>Enjoy reliable rides at the lowest fares — anytime, anywhere.</p>
-          <a href="#passengers" class="btn">Book a Ride</a>
-        </div>
-      </div>
-
-      <!-- Slide 3 -->
-      <div class="slide">
-        <img src="images/banner3.png" alt="Safe and Reliable"/>
-        <div class="caption">
-          <h2>Safe, Fast and Reliable</h2>
-          <p>RideHaven ensures every journey is smooth, safe, and hassle-free.</p>
-          <a href="#features" class="btn">Explore Features</a>
-        </div>
-      </div>
-		
-		<!-- Slide 4 -->
-      <div class="slide">
-        <img src="images/banner4.jpg" alt="Safe and Reliable"/>
-        <div class="caption">
-          <h2>Safe, Fast and Reliable</h2>
-          <p>RideHaven ensures every journey is smooth, safe, and hassle-free.</p>
-          <a href="#features" class="btn">Explore Features</a>
+  <!-- Hero Carousel -->
+  <section id="home" class="carousel" aria-roledescription="carousel">
+    <div class="slide active">
+      <img src="images/banner1.png" alt="Driver smiling while using the RideHaven app"/>
+      <div class="caption">
+        <div class="container">
+          <div class="caption-inner">
+            <span class="tag"><i></i> Now onboarding drivers</span>
+            <h1>Drive and <em>Earn</em> with RideHaven</h1>
+            <p>Flexible hours, great incentives, and the freedom to be your own boss.</p>
+            <div class="btn-row">
+              <a href="#drivers" class="btn btn-primary">Start Driving
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#features" class="btn btn-ghost">Learn More</a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- Carousel Navigation Buttons -->
-    <button class="prev">&#10094;</button>
-    <button class="next">&#10095;</button>
+    <div class="slide">
+      <img src="images/banner2.png" alt="Passenger enjoying an affordable ride"/>
+      <div class="caption">
+        <div class="container">
+          <div class="caption-inner">
+            <span class="tag"><i></i> Fair, upfront pricing</span>
+            <h2>Affordable Rides, <em>Every Day</em></h2>
+            <p>Enjoy reliable rides at the lowest fares — anytime, anywhere.</p>
+            <div class="btn-row">
+              <a href="#passengers" class="btn btn-primary">Book a Ride
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#download" class="btn btn-ghost">Get the App</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/banner3.png" alt="Safe and reliable RideHaven trip"/>
+      <div class="caption">
+        <div class="container">
+          <div class="caption-inner">
+            <span class="tag"><i></i> Safety first, always</span>
+            <h2>Safe, Fast and <em>Reliable</em></h2>
+            <p>RideHaven ensures every journey is smooth, safe, and hassle-free.</p>
+            <div class="btn-row">
+              <a href="#features" class="btn btn-primary">Explore Features
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/banner4.jpg" alt="RideHaven car on the road"/>
+      <div class="caption">
+        <div class="container">
+          <div class="caption-inner">
+            <span class="tag"><i></i> Your city, your ride</span>
+            <h2>Wherever You're Going, <em>We'll Get You There</em></h2>
+            <p>From the daily commute to a late night home — a RideHaven is only a few taps away.</p>
+            <div class="btn-row">
+              <a href="#download" class="btn btn-primary">Download the App
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-controls">
+      <div class="container">
+        <div class="dots"></div>
+        <div class="arrows">
+          <button class="prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- Features Section -->
-  <section id="features" class="features-section">
+  <!-- Trust strip -->
+  <div class="trust">
     <div class="container">
-      <h2>Features</h2>
+      <div class="trust-grid reveal">
+        <div class="trust-item">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div><strong>Verified Drivers</strong><small>Screened for your safety</small></div>
+        </div>
+        <div class="trust-item">
+          <div class="icon-badge orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div>
+          <div><strong>Upfront Fares</strong><small>No surprises at drop-off</small></div>
+        </div>
+        <div class="trust-item">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><strong>Live Tracking</strong><small>Share your trip in real time</small></div>
+        </div>
+        <div class="trust-item">
+          <div class="icon-badge orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></div>
+          <div><strong>Friendly Support</strong><small>Here whenever you need us</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why RideHaven</span>
+        <h2>Everything you need for a better ride</h2>
+        <p>Built for passengers who value their time and money, and for drivers who want to earn on their own terms.</p>
+      </div>
       <div class="features-grid">
-        <div class="feature-card">
+        <div class="feature-card reveal">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg></div>
           <h3>Low Fares</h3>
           <p>Get the best rates for all your rides, every day.</p>
         </div>
-        <div class="feature-card">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="icon-badge orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
           <h3>Fast Pickups</h3>
           <p>Experience quick and reliable pickups in your area.</p>
         </div>
-        <div class="feature-card">
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
           <h3>Earn as a Driver</h3>
           <p>Drive with us and enjoy great earnings and bonuses.</p>
         </div>
-        <div class="feature-card">
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="icon-badge orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
           <h3>Referral Bonuses</h3>
           <p>Invite friends and earn rewards with every referral.</p>
         </div>
@@ -102,45 +184,235 @@
     </div>
   </section>
 
-  <!-- Drivers Section -->
-  <section id="drivers" class="drivers-section">
+  <!-- How it works -->
+  <section class="section section--tint">
     <div class="container">
-      <h2>For Drivers</h2>
-      <p>Join RideHaven and boost your earnings with flexible working hours.</p>
-      <a href="#download" class="btn">Start Driving</a>
+      <div class="section-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>Your ride in three simple steps</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>Set your destination</h3>
+          <p>Open the app, enter where you're going and see your fare before you book.</p>
+        </div>
+        <div class="step reveal reveal-delay-1">
+          <h3>Get matched</h3>
+          <p>A nearby verified driver accepts your trip and you can track them to your door.</p>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <h3>Ride and relax</h3>
+          <p>Sit back, share your trip with loved ones, and rate your driver when you arrive.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Passengers Section -->
-  <section id="passengers" class="passengers-section">
+  <!-- Drivers & Passengers -->
+  <section class="section">
     <div class="container">
-      <h2>For Passengers</h2>
-      <p>Experience safe, affordable, and convenient rides with RideHaven.</p>
-      <a href="#download" class="btn">Book a Ride</a>
+      <div id="drivers" class="split">
+        <div class="split-media reveal">
+          <img src="images/banner1.png" alt="RideHaven driver in their car"/>
+          <div class="float-card">
+            <div class="icon-badge orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            Drive on your own schedule
+          </div>
+        </div>
+        <div class="split-body reveal reveal-delay-1">
+          <span class="eyebrow">For Drivers</span>
+          <h2>Turn your car into a source of income</h2>
+          <p>Join RideHaven and boost your earnings with flexible working hours.</p>
+          <ul class="check-list">
+            <li>Choose when and where you drive</li>
+            <li>Competitive earnings with bonuses and incentives</li>
+            <li>Dedicated driver support team</li>
+          </ul>
+          <a href="#download" class="btn btn-green">Start Driving
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div id="passengers" class="split reverse">
+        <div class="split-media reveal">
+          <img src="images/banner2.png" alt="Passenger riding with RideHaven"/>
+          <div class="float-card">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            Safety built into every trip
+          </div>
+        </div>
+        <div class="split-body reveal reveal-delay-1">
+          <span class="eyebrow">For Passengers</span>
+          <h2>Comfortable rides at prices you'll love</h2>
+          <p>Experience safe, affordable, and convenient rides with RideHaven.</p>
+          <ul class="check-list">
+            <li>See your fare upfront before you book</li>
+            <li>Track your driver and share your trip live</li>
+            <li>Courteous, verified drivers</li>
+          </ul>
+          <a href="#download" class="btn btn-primary">Book a Ride
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact-section">
+  <!-- Leadership teaser -->
+  <section class="section section--tint">
     <div class="container">
-      <h2>Contact Us</h2>
-      <form class="contact-form">
-        <input type="text" placeholder="Your Name" required/>
-        <input type="email" placeholder="Your Email" required/>
-        <textarea placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn">Send Message</button>
+      <div class="leader-teaser reveal">
+        <div class="photo">
+          <img src="images/ceo.png" alt="Joseph J. M. Snow, Chief Executive Officer of RideHaven"/>
+        </div>
+        <div>
+          <svg class="quote-mark" viewBox="0 0 24 24" fill="currentColor"><path d="M9.6 5C6 6.6 3.5 9.9 3.5 14v5h6.5v-6.5H6.8c.2-2.6 1.8-4.7 4.1-5.8L9.6 5zm10 0C16 6.6 13.5 9.9 13.5 14v5H20v-6.5h-3.2c.2-2.6 1.8-4.7 4.1-5.8L19.6 5z"/></svg>
+          <blockquote>Every ride is a promise — to arrive safely, to be treated with respect, and to pay a fair price. That promise is what RideHaven is built on.</blockquote>
+          <div class="who">
+            <strong>Joseph J. M. Snow</strong>
+            <span>Chief Executive Officer, RideHaven</span>
+          </div>
+          <a href="staff.html" class="btn btn-outline">Meet Our Leadership
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA -->
+  <section id="download" class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <h2>Ready to ride with RideHaven?</h2>
+          <p>Download the app to book your first ride, or sign up as a driver and start earning.</p>
+        </div>
+        <!-- TODO: replace "#" with the real App Store link -->
+        <div class="store-buttons">
+          <a href="https://play.google.com/store/apps/details?id=com.selah.ridehaven" class="store-btn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7l-.1.1zM16.9 15.6l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2-.1 0zM17 15.5L13.6 12 3.6 22.2c.4.4 1 .4 1.7.1L17 15.5M17 8.5L5.3 1.8c-.7-.4-1.3-.3-1.7.1L13.6 12 17 8.5z"/></svg>
+            <span><small>GET IT ON</small><strong>Google Play</strong></span>
+          </a>
+          <a href="#" class="store-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.8 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
+            <span><small>Download on the</small><strong>App Store</strong></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section--tint">
+    <div class="container contact-wrap">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Get in touch</span>
+        <h2>We'd love to hear from you</h2>
+        <p>Questions about a trip, partnering with us, or becoming a driver? Send us a message and our team will get back to you.</p>
+        <div class="contact-points">
+          <div>
+            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <div><strong>Rider &amp; driver support</strong><span>Help with trips, payments and accounts</span></div>
+          </div>
+          <div>
+            <div class="icon-badge orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/></svg></div>
+            <div><strong>Partnerships</strong><span>Corporate accounts and business enquiries</span></div>
+          </div>
+        </div>
+        <div class="privacy-note">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <div>
+            <strong>Your data, your choice</strong>
+            <p>Read how we protect your information in our <a href="https://ride-haven-c3f8a.web.app/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://ride-haven-c3f8a.web.app/terms" target="_blank" rel="noopener">Terms of Service</a>. Want to leave? You can <a href="https://ride-haven-c3f8a.web.app/delete-account" target="_blank" rel="noopener">delete your account</a> at any time.</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal reveal-delay-1">
+        <div>
+          <label for="name">Your Name</label>
+          <input id="name" type="text" placeholder="Jane Doe" required/>
+        </div>
+        <div>
+          <label for="email">Your Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required/>
+        </div>
+        <div class="full">
+          <label for="topic">I'm a…</label>
+          <select id="topic">
+            <option>Passenger</option>
+            <option>Driver</option>
+            <option>Business / Partner</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="message">Your Message</label>
+          <textarea id="message" placeholder="How can we help?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
       </form>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <div class="container footer-container">
-      <p>&copy; 2025 RideHaven. All rights reserved.</p>
-      <div class="socials">
-        <a href="#"><img src="images/facebook.png" alt="Facebook"/></a>
-        <a href="#"><img src="images/twitter.png" alt="Twitter"/></a>
-        <a href="#"><img src="images/instagram.png" alt="Instagram"/></a>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><img src="images/logo.png" alt="" class="logo-img"><span>Ride<em>Haven</em></span></a>
+          <p>Your trusted ride-hailing app — safe, affordable and reliable rides, and flexible earning for drivers.</p>
+          <!-- TODO: replace "#" with the real social profile links -->
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2C16.7 2.1 15.7 2 14.6 2 12.2 2 10.6 3.4 10.6 6.1V8H8v3.3h2.6V22H14V11.3h2.6L17 8h-3z"/></svg></a>
+            <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="staff.html">Our Team</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Riders</h4>
+          <ul class="footer-links">
+            <li><a href="#passengers">Book a Ride</a></li>
+            <li><a href="#download">Download the App</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Drivers</h4>
+          <ul class="footer-links">
+            <li><a href="#drivers">Drive &amp; Earn</a></li>
+            <li><a href="#features">Referral Bonuses</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links legal-links">
+            <li><a href="https://ride-haven-c3f8a.web.app/privacy" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Privacy Policy</a></li>
+            <li><a href="https://ride-haven-c3f8a.web.app/terms" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>Terms of Service</a></li>
+            <li><a href="https://ride-haven-c3f8a.web.app/delete-account" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="17" y1="11" x2="23" y2="11"/></svg>Delete Account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span class="year">2025</span> RideHaven. All rights reserved.</p>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="https://ride-haven-c3f8a.web.app/privacy" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://ride-haven-c3f8a.web.app/terms" target="_blank" rel="noopener">Terms</a>
+          <a href="https://ride-haven-c3f8a.web.app/delete-account" target="_blank" rel="noopener">Delete Account</a>
+        </nav>
       </div>
     </div>
   </footer>
