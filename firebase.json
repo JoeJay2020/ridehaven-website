@@ -1,0 +1,25 @@
+{
+  "hosting": {
+    "site": "ridehaven-co-zw",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "CNAME",
+      "_notes/**",
+      "*.zip",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(png|jpg|jpeg|svg|webp)",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      },
+      {
+        "source": "**/*.@(css|js)",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+      }
+    ]
+  }
+}
